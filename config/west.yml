@@ -1,14 +1,17 @@
 manifest:
   remotes:
-    - name: zmkfirmware
-      url-base: https://github.com/zmkfirmware
+    - name: cormoran
+      url-base: https://github.com/cormoran
     - name: carrefinho
       url-base: https://github.com/carrefinho
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: main
+      remote: cormoran
+      revision: main+dya
       import: app/west.yml
+    - name: zmk-module-battery-history
+      remote: cormoran
+      revision: main
     - name: prospector-zmk-module
       remote: carrefinho
       revision: feat/new-status-screens
