@@ -1,11 +1,13 @@
 include:
   - board: xiao_ble//zmk
     shield: totem_left
+    cmake-args: -DCONFIG_ZMK_BATTERY_REPORTING=y -DCONFIG_ZMK_BATTERY_HISTORY=y -DCONFIG_ZMK_SPLIT_RELAY_EVENT=y
   - board: xiao_ble//zmk
     shield: totem_right
+    cmake-args: -DCONFIG_ZMK_BATTERY_REPORTING=y -DCONFIG_ZMK_BATTERY_HISTORY=y -DCONFIG_ZMK_SPLIT_RELAY_EVENT=y
   - board: xiao_ble//zmk
     shield: totem_dongle prospector_adapter
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n -DCONFIG_ZMK_BATTERY_HISTORY=y -DCONFIG_ZMK_BATTERY_HISTORY_STUDIO_RPC=y -DCONFIG_ZMK_SPLIT_RELAY_EVENT=y
   - board: xiao_ble//zmk
     shield: settings_reset
